@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+*.db
+dashboard.html
+.DS_Store
