@@ -1,0 +1,24 @@
+{
+  "bmi": 22.9,
+  "category": "normal",
+  "disclaimer": "Educational demo only \u2014 not medical advice. Consult a qualified health professional for personal guidance."
+}
+{
+  "bmr_kcal": 1679,
+  "activity": "moderate",
+  "activity_factor": 1.55,
+  "tdee_kcal": 2602,
+  "disclaimer": "Educational demo only \u2014 not medical advice. Consult a qualified health professional for personal guidance."
+}
+{
+  "week_start": "2026-12-26",
+  "week_end": "2027-01-01",
+  "days_logged": 7,
+  "avg_calories": 2255.7,
+  "avg_water_ml": 1958.6,
+  "avg_steps": 8624.3,
+  "total_steps": 60370,
+  "weight_change_kg": -0.2,
+  "days_meeting_8000_steps": 3,
+  "disclaimer": "Educational demo only \u2014 not medical advice. Consult a qualified health professional for personal guidance."
+}
